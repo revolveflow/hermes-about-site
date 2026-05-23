@@ -1,0 +1,44 @@
+:root {
+  --bg: #0b1020;
+  --card: #121a33;
+  --text: #e8ecff;
+  --muted: #b8c0e6;
+  --accent: #7aa2ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(circle at top, #16203f, var(--bg));
+  color: var(--text);
+}
+
+.card {
+  width: min(700px, 92vw);
+  background: color-mix(in oklab, var(--card) 86%, black);
+  border: 1px solid #2a3766;
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 20px 60px rgba(0,0,0,.35);
+}
+
+h1 { margin-top: 0; font-size: clamp(1.8rem, 2.5vw, 2.5rem); }
+p { color: var(--muted); line-height: 1.65; }
+
+.btn {
+  display: inline-block;
+  margin-top: .8rem;
+  text-decoration: none;
+  background: var(--accent);
+  color: #08102c;
+  padding: .75rem 1rem;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.btn:hover { filter: brightness(1.06); }
